@@ -1,0 +1,122 @@
+
+
+.reverifiplus-container{
+    margin:  .625rem; ;
+    font-family: var(--text-font-family);
+    display: flex;
+    flex-direction: column;
+}
+
+.reverifi-details{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.reverifi-sec-title{
+    margin-left: 39px;
+    font-size: 22px;
+}
+.plus-item{
+    color: var(--primary-btn-color);
+}
+.reverifi-sec-par{
+    padding-left: 39px;
+    margin: 0;
+    opacity: 50%;
+    margin-bottom: 15px;
+}
+
+.see-more-button{
+    background-color: #B2D235;
+    border: none;
+    font-size: 16px;
+    border-radius: 20px;
+    margin-bottom: 35px;
+    width: 130px;
+    height: 40px;
+    color: white;
+    margin-left: 39px;
+}
+.text-wrapper{
+    font-size: .875rem;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.reverifi-icons{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.first-row{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 45px;
+}
+
+.text-wrapper2{
+    font-size: .875rem;
+    display: flex;
+    padding-left: 31px;
+    gap: 42px;
+}
+
+.sec-row{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 45px;
+    margin-top: 36px;
+}
+
+.break-line{
+    display: none;
+}
+@media (min-width:40.625rem) {
+    .break-line{
+    display: block;
+}
+.reverifiplus-container{
+    flex-direction: row;
+    max-width: 90rem;
+    margin: 0 auto;
+    min-width: 786px;
+}
+
+.reverifi-details{
+        width: 50%;
+}
+
+.reverifi-sec-title{
+        font-size: 32px;
+}
+
+.reverifi-sec-par{
+        font-size: 18px;
+}
+
+.see-more-button{
+        margin-top: 28px;
+}
+.text-wrapper{
+    justify-content: space-evenly;
+    margin-top: 10px;
+}
+
+
+.first-row{
+    gap: 0;
+    justify-content: space-around;
+}
+
+.text-wrapper2{
+        display: flex;
+    margin-top: 15px;
+}
+
+.sec-row{
+    justify-content: space-around;
+    gap: .625rem;
+}
+}

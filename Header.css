@@ -1,0 +1,105 @@
+
+.nav-container{
+    display: var(--flex-display);
+    align-items: var(--center-align);
+    justify-content: var(--justify-center);
+    height: 5rem;
+    background-color: var(--nav-footer-color);
+
+}
+.main-nav{
+    background-color: var(--nav-footer-color);
+    width: 100%;
+}
+
+.nav__icons{
+    display: var(--flex-display);
+    justify-content: var(--justify-center);
+    align-items: var(--align-center);
+    height: 100%;
+}
+.nav__side{
+    width: 1.5rem;
+    height: 1.244rem;
+    padding-left: 1.5rem;
+    object-fit: cover;
+}
+.nav__logo{
+    margin: 0 auto;
+    padding-top: .338rem;
+    max-width: 6.25rem;
+    width: 6.25rem;
+    height: 3.125rem;
+    padding-right: 2.5rem;
+}
+.nav__items{
+    display: none;
+}
+.nav__buttons{
+    display: none;
+}
+
+
+
+@media (min-width:40.625rem) {
+.nav__side{
+    display: none;
+}
+.main-nav{
+    max-width: 90rem;
+}
+.nav__logo{
+    margin-left: 1.5625rem;
+    margin-top: -0.225rem;
+}
+.nav__items{
+    display: var(--flex-display);
+    justify-content: space-evenly;
+    align-items: center;
+}
+.main-nav{
+    display: flex;
+    align-items: var(--center-align);
+}
+.nav__items{
+    display: var(--flex-display);
+    justify-content: var(--justify-center);
+    align-items: var(--center-align);
+    font-family: var(--text-font-family);
+    }
+.nav__links{
+    list-style: none;
+    display: var(--flex-display);
+    align-items: var(--align-center);
+    color: var(--nav-footer-text-color);
+    font-size: var(--nav-footer-font-size);
+    font-weight: var(--nav-font-weight);
+    margin-right: 2.0625rem;
+    gap: 1.5625rem;
+    padding-left: .3125rem;
+}   
+.nav__buttons{
+    display: var(--flex-display);
+    justify-content: var(--justify-center);
+    align-items: var(--align-center);
+    gap: 1.25rem;
+    font-family: var(--text-font-family);
+    margin-left: auto;
+    padding-right: 25px;
+}
+.joinus-button{
+    border: none;
+    border-radius: 1.25rem;
+    background-color: var(--primary-btn-color);
+    width: 100px;
+    height: 34px;
+    font-weight: 600;
+    color: var(--nav-footer-text-color);
+
+}
+.signin-link{
+    color: var(--nav-footer-text-color);
+    font-weight: 500;
+    font-size: 14px;
+}
+}

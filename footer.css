@@ -1,0 +1,160 @@
+.footer-container{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.25rem;
+    font-family: var(--text-font-family);
+    margin-top: 35px;
+    margin-left: .9375rem;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.contact-us{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: #222222;
+    gap: 1.25rem;
+
+}
+.contact-details{
+    color: #222222;
+    opacity: 50%;
+}
+.reverifi-logo{
+    width: 7.5rem;
+    height: 3.75rem;
+}
+.sub-title{
+    color: #B2D235;
+}
+.helpful-links{
+    display: flex;
+    flex-direction: column;
+    gap: .9375rem;
+
+}
+.footer-link{
+    text-decoration: none;
+    color: #222222;
+    opacity: 50%;
+}
+.company-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: .9375rem;
+}
+.company-links{
+    color: #222222;
+    opacity: 50%;
+}
+.subscribe-sec{
+    display: flex;
+    flex-direction: column;
+    gap: .9375rem;
+}
+.sub-wrapper{
+    display: flex;
+    gap: .625rem;
+    align-items: center;
+}
+.sub-par{
+    color: #222222;
+    opacity: 50%;
+    font-size: .75rem;
+}
+
+.sub-btn{
+    background: #B2D235;
+border-radius: 1.75rem;
+border: none;
+width: 7.5rem;
+height: 2.375rem;
+}
+
+
+@media (min-width:40.625rem) {
+    .footer-container{
+    flex-direction: row;
+    gap: 2.5rem;
+}
+.social-icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.contact-us{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    color: #222222;
+    gap: 1.25rem;
+
+}
+.contact-details{
+    color: #222222;
+    opacity: 50%;
+}
+.reverifi-logo{
+    width: 7.5rem;
+    height: 3.75rem;
+}
+.sub-title{
+    color: #B2D235;
+}
+.helpful-links{
+    display: flex;
+    flex-direction: column;
+    gap: .9375rem;
+
+}
+.footer-link{
+    text-decoration: none;
+    color: #222222;
+    opacity: 50%;
+}
+.company-details{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: .9375rem;
+}
+.company-links{
+    color: #222222;
+    opacity: 50%;
+}
+.subscribe-sec{
+    display: flex;
+    flex-direction: column;
+    gap: .9375rem;
+}
+.sub-wrapper{
+    display: flex;
+    gap: .625rem;
+    align-items: center;
+}
+.sub-par{
+    color: #222222;
+    opacity: 50%;
+    font-size: .75rem;
+}
+
+.sub-btn{
+    background: #B2D235;
+border-radius: 1.75rem;
+border: none;
+width: 7.5rem;
+height: 2.375rem;
+}
+
+
+    
+}

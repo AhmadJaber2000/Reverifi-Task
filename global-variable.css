@@ -1,0 +1,13 @@
+:root{
+    --primary-btn-color : #B2D235;
+    --nav-footer-color :#222222;
+    --nav-footer-text-color:#FFFFFF;
+    --bg-color: #FFFFFF;
+    --flex-display:flex;
+    --align-center:center;
+    --justify-center:center;
+    --grid-display:grid;
+    --text-font-family:'Montserrat', sans-serif;
+    --nav-footer-font-size:.875rem;
+    --nav-font-weight:500;
+}

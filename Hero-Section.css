@@ -1,0 +1,122 @@
+
+.hero{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 31.25rem;
+}
+.header-search-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+}
+.main-header{
+    font-family: var(--text-font-family);
+    font-weight: 600;
+    font-size: 1.75rem;
+    margin-left: -0.367rem;
+    margin-top: 36px;
+}
+.search-bar{
+    display: var(--flex-display);
+    justify-content: center;
+    align-items: center;
+    font-family: var(--text-font-family);
+    border-radius: 2.1875rem;
+    box-shadow: 0px 1px 3px 0px #22222229;
+    margin-top: 1.5625rem;
+    height: 3.4375rem;
+    width: 344px;
+    max-width: 95%;
+    margin-top: 0;
+}
+.search-bar-icon-text{
+    display: var(--flex-display);
+    opacity:0.5;
+    margin: 16px;
+}
+.location-pin{
+    width: .75rem;
+    height: 1rem;
+}
+.search-bar-text{
+    font-family: var(--text-font-family);
+    font-weight: 400;
+    font-size: .75rem;
+    padding-left: .3125rem;
+}
+.search-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background-color: var(--primary-btn-color);
+    height: 2.5rem;
+    width: 2.5rem;
+    border-radius: 50%;
+    margin-left: auto;
+    margin-right: .5rem;
+}
+.desktop-img{
+    display: none;
+}
+.mobile-img{
+    margin-top: 2.25rem;
+    max-width: 100%;
+}
+
+@media (min-width:40.625rem) {
+    .mobile-img{
+        display: none;
+    }
+    .desktop-img{
+        display: block;
+        width: 100%;
+        padding-top: 30px;
+    }
+
+    .hero{
+        margin: 0 auto;
+        flex-direction: row;
+        max-width: 90rem;
+        justify-content: unset;
+        align-items: unset;
+    }
+    .img-container{
+        max-width: 90rem;    
+        margin-left: auto;
+        padding-right: .75rem;
+        width: 37.5rem;
+        height: 37.5rem;
+    }
+    .header-search-wrapper{
+        max-width: 90rem;
+        width: 50%;
+        height: 37.5rem;
+        justify-content: unset;
+        margin-top: 3.125rem;
+        font-size: 4vw;
+        align-items: flex-start;
+        padding-left: 50px;
+    }
+    .search-bar{
+        width: 231.1375rem;
+        max-width: 84%;
+        margin-left: -0.75rem;
+    }
+    .search-bar-icon-text{
+        flex: 1;
+    }
+    .search-bar-text{
+    font-size: 1rem;
+}
+
+.main-header{
+    max-width: 90rem;
+    font-size: clamp(1.75rem,4vw,3.125rem);
+}
+}
